@@ -1,0 +1,4 @@
+# Keep the install files byte-for-byte as supplied.
+profiles/*.json -text
+scripts/*.lua -text
+*.png binary
