@@ -233,6 +233,6 @@ Those checks do not prove that a control works in the real FF777. The following 
 
 ## License
 
-No license has been chosen yet.
+Released under the [MIT License](LICENSE).
 
 Rowsfire, FlightFactor, Boeing and X-Plane are trademarks of their respective owners.
