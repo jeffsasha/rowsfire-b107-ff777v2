@@ -1,5 +1,12 @@
 # Rowsfire B107 V2 for the FlightFactor 777 v2
 
+[![Latest release](https://img.shields.io/github/v/release/jeffsasha/rowsfire-b107-ff777v2?label=release&color=brightgreen)](https://github.com/jeffsasha/rowsfire-b107-ff777v2/releases/latest)
+[![Status: active](https://img.shields.io/badge/status-active-brightgreen)](CHANGELOG.md)
+[![X-Plane 12 on Windows](https://img.shields.io/badge/X--Plane%2012-Windows-blue)](#what-you-need)
+[![Aircraft: 777-200ER, 777-300ER and 777F](https://img.shields.io/badge/FF777%20v2-200ER%20%7C%20300ER%20%7C%20777F-blue)](#downloads)
+[![Hardware test: not recorded](https://img.shields.io/badge/hardware%20test-not%20recorded-orange)](#test-status)
+[![License: MIT](https://img.shields.io/github/license/jeffsasha/rowsfire-b107-ff777v2?label=license&color=blue)](LICENSE)
+
 Use a Rowsfire B107 V2 overhead panel with the FlightFactor 777 v2 in X-Plane 12.
 
 The B107 V2 is a physical overhead panel modeled on the Boeing 737. This community project makes its switches and knobs operate matching controls in the 777, such as fuel pumps, hydraulics, PACKs and lights. Where the two aircraft differ, a B107 control is assigned to a useful 777 function instead.
