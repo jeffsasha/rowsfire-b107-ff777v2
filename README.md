@@ -30,14 +30,14 @@ Download the profile for your aircraft **and** the shared script.
 | Aircraft | X-Plane aircraft ID | Rowsfire profile |
 |---|---|---|
 | 777-200ER | `777-200ER_xp12` | [B107_V2_FF777-200ER_v0.7.7.json](https://github.com/jeffsasha/rowsfire-b107-ff777v2/releases/download/v0.7.7/B107_V2_FF777-200ER_v0.7.7.json) |
-| 777-300ER | `777-300ER_xp12` | v0.7.6 profile: **not available here yet** |
+| 777-300ER | `777-300ER_xp12` | [B107_V2_FF777-300ER_v0.7.6_GLARESHIELD_ONLY.json](https://github.com/jeffsasha/rowsfire-b107-ff777v2/releases/download/v0.7.7/B107_V2_FF777-300ER_v0.7.6_GLARESHIELD_ONLY.json) |
 | 777F | `777-F_xp12` | [B107_V2_FF777F_v0.7.7.json](https://github.com/jeffsasha/rowsfire-b107-ff777v2/releases/download/v0.7.7/B107_V2_FF777F_v0.7.7.json) |
 
 | Used by | Shared FlyWithLua script |
 |---|---|
 | All three aircraft | [B107_FF777_v0.7.7_Multi_Aircraft.lua](https://github.com/jeffsasha/rowsfire-b107-ff777v2/releases/download/v0.7.7/B107_FF777_v0.7.7_Multi_Aircraft.lua) |
 
-The version numbers for the 777-300ER are meant to differ: it uses its v0.7.6 profile with the v0.7.7 script. Do not import another aircraft's profile in its place.
+The version numbers for the 777-300ER are meant to differ: it uses its v0.7.6 profile with the v0.7.7 script. Despite `GLARESHIELD_ONLY` in its name, that file is the complete profile, with the same 46 mappings as the other two.
 
 ## Installation
 
@@ -219,7 +219,7 @@ Before each import, check that the Rowsfire dropdown shows a 777 and not the Zib
 | Aircraft | Checked against the files | Tested with a physical B107 V2 |
 |---|---|---|
 | 777-200ER | Yes | No test recorded |
-| 777-300ER | Script only; the profile is not here yet | No test recorded |
+| 777-300ER | Yes | No test recorded |
 | 777F | Yes | No test recorded |
 
 "Checked against the files" means that the JSON is valid, the aircraft ID is correct, and every script command named in the profile exists in the Lua script. The script was also run against a simple stand-in for X-Plane. For all three aircraft names, its ON/OFF commands reached the requested position, and repeating a command did not toggle the switch back.

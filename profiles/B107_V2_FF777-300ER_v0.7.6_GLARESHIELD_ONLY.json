@@ -1,0 +1,1094 @@
+{
+  "format": "rowsfire-custom-mapping",
+  "schema": 2,
+  "simulator": "xplane",
+  "product": "B107_V2",
+  "aircraft": "777-300ER_xp12",
+  "aircraftName": "Boeing 777-300ER  (777-300ER_xp12)",
+  "mappings": [
+    {
+      "control": "MASTERBAT",
+      "name": "My config",
+      "selected": true,
+      "label": "BATTERY",
+      "inputs": [
+        {
+          "key": "MASTERBAT",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/battery_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/battery_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "FPFWDL",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "FUEL LEFT FWD",
+      "inputs": [
+        {
+          "key": "FPFWDL",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/fuel_lf_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/fuel_lf_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "FPAFTL",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "FUEL LEFT AFT",
+      "inputs": [
+        {
+          "key": "FPAFTL",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/fuel_la_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/fuel_la_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "FPFWDR",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "FUEL RIGHT FWD",
+      "inputs": [
+        {
+          "key": "FPFWDR",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/fuel_rf_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/fuel_rf_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "FPAFTR",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "FUEL RIGHT AFT",
+      "inputs": [
+        {
+          "key": "FPAFTR",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/fuel_ra_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/fuel_ra_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "FPCTRL",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "FUEL CENTER L",
+      "inputs": [
+        {
+          "key": "FPCTRL",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/fuel_cl_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/fuel_cl_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "FPCTRR",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "FUEL CENTER R",
+      "inputs": [
+        {
+          "key": "FPCTRR",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/fuel_cr_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/fuel_cr_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "LOGOLT",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "LOGO LIGHT",
+      "inputs": [
+        {
+          "key": "LOGOLT",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/logo_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/logo_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "WINGLT",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "WING LIGHT",
+      "inputs": [
+        {
+          "key": "WINGLT",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/wing_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/wing_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "TAXILT",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "TAXI LIGHT",
+      "inputs": [
+        {
+          "key": "TAXILT",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/taxi_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/taxi_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "RUNWAYL",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "RUNWAY TURNOFF L",
+      "inputs": [
+        {
+          "key": "RUNWAYL",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/runway_l_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/runway_l_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "RUNWAYR",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "RUNWAY TURNOFF R",
+      "inputs": [
+        {
+          "key": "RUNWAYR",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/runway_r_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/runway_r_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "LANDINGL",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "LANDING LIGHT L + NOSE",
+      "inputs": [
+        {
+          "key": "LANDINGL",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/landing_l_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/landing_l_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "LANDINGR",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "LANDING LIGHT R",
+      "inputs": [
+        {
+          "key": "LANDINGR",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/landing_r_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/landing_r_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "GNDPWROFF",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "GROUND POWER (PRIMARY + SECONDARY)",
+      "inputs": [
+        {
+          "key": "GNDPWRON",
+          "applyOnConnect": false,
+          "events": {
+            "PRESS": "CMD 1-sim/command/primExtPwrButton_button\nCMD 1-sim/command/seconExtPwrButton_button"
+          }
+        },
+        {
+          "key": "GNDPWROFF",
+          "applyOnConnect": false,
+          "events": {
+            "PRESS": "CMD 1-sim/command/primExtPwrButton_button\nCMD 1-sim/command/seconExtPwrButton_button"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "EAPUGEN1OFF",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "APU GEN (experimental, uses left B107 switch)",
+      "inputs": [
+        {
+          "key": "EAPUGEN1ON",
+          "applyOnConnect": false,
+          "events": {
+            "PRESS": "CMD FlyWithLua/B107_FF777/apu_gen_on"
+          }
+        },
+        {
+          "key": "EAPUGEN1OFF",
+          "applyOnConnect": false,
+          "events": {
+            "PRESS": "CMD FlyWithLua/B107_FF777/apu_gen_off"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "APUSTARTOFF",
+      "name": "FF777 test",
+      "selected": true,
+      "label": "APU selector (OFF / ON / START)",
+      "inputs": [
+        {
+          "key": "APUSTARTOFF",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD 1-sim/command/apuSwitch_set_0",
+            "DOWN": "CMD 1-sim/command/apuSwitch_set_1"
+          }
+        },
+        {
+          "key": "APUSTART",
+          "applyOnConnect": false,
+          "events": {
+            "PRESS": "CMD 1-sim/command/apuSwitch_set_2"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "FPCROSSFEED",
+      "name": "FF777 v0.4",
+      "selected": true,
+      "label": "FUEL CROSSFEED FWD (experimental)",
+      "inputs": [
+        {
+          "key": "FPCROSSFEED",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/crossfeed_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/crossfeed_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "ACLIGHTS",
+      "name": "FF777 v0.4",
+      "selected": true,
+      "label": "BEACON (candidate)",
+      "inputs": [
+        {
+          "key": "ACLIGHTS",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/beacon_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/beacon_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "WHLSIDE",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "L SIDE WINDOW HEAT",
+      "inputs": [
+        {
+          "key": "WHLSIDE",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/window_ls_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/window_ls_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "WHLFWD",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "L FWD WINDOW HEAT",
+      "inputs": [
+        {
+          "key": "WHLFWD",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/window_lf_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/window_lf_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "WHRFWD",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "R FWD WINDOW HEAT",
+      "inputs": [
+        {
+          "key": "WHRFWD",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/window_rf_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/window_rf_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "WHRSIDE",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "R SIDE WINDOW HEAT",
+      "inputs": [
+        {
+          "key": "WHRSIDE",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/window_rs_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/window_rs_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "HPENG1",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "ENG 1 - L ENG PRIMARY",
+      "inputs": [
+        {
+          "key": "HPENG1",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/eng1_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/eng1_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "HPENG2",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "ENG 2 - R ENG PRIMARY",
+      "inputs": [
+        {
+          "key": "HPENG2",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/eng2_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/eng2_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "BLEEDENG1",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "L ENGINE BLEED",
+      "inputs": [
+        {
+          "key": "BLEEDENG1",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/bleed_l_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/bleed_l_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "BLEEDAPU",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "APU BLEED",
+      "inputs": [
+        {
+          "key": "BLEEDAPU",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/bleed_apu_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/bleed_apu_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "BLEEDENG2",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "R ENGINE BLEED",
+      "inputs": [
+        {
+          "key": "BLEEDENG2",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/bleed_r_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/bleed_r_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "WINGANTIICE",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "WING ANTI-ICE OFF / AUTO",
+      "inputs": [
+        {
+          "key": "WINGANTIICE",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD 1-sim/command/antiiceWingsSwitch_set_0",
+            "DOWN": "CMD 1-sim/command/antiiceWingsSwitch_set_1"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "ENG1ANTIICE",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "L ENGINE ANTI-ICE OFF / AUTO",
+      "inputs": [
+        {
+          "key": "ENG1ANTIICE",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD 1-sim/command/antiiceEngLeftSwitch_set_0",
+            "DOWN": "CMD 1-sim/command/antiiceEngLeftSwitch_set_1"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "ENG2ANTIICE",
+      "name": "FF777 v0.5",
+      "selected": true,
+      "label": "R ENGINE ANTI-ICE OFF / AUTO",
+      "inputs": [
+        {
+          "key": "ENG2ANTIICE",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD 1-sim/command/antiiceEngRightSwitch_set_0",
+            "DOWN": "CMD 1-sim/command/antiiceEngRightSwitch_set_1"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "PSTEADY",
+      "name": "FF777 v0.5.1",
+      "selected": true,
+      "label": "STROBE (STROBE & STEADY / OFF)",
+      "inputs": [
+        {
+          "key": "PSTEADY",
+          "applyOnConnect": false,
+          "events": {
+            "0": "CMD FlyWithLua/B107_FF777/strobe_off",
+            "1": "CMD FlyWithLua/B107_FF777/strobe_off",
+            "2": "CMD FlyWithLua/B107_FF777/strobe_on",
+            "UP": "CMD FlyWithLua/B107_FF777/strobe_off",
+            "MID": "CMD FlyWithLua/B107_FF777/strobe_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/strobe_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "HPELEC2",
+      "name": "FF777 v0.6",
+      "selected": true,
+      "label": "ELEC 2 - C1 ELEC / C1 AIR / L ELEC",
+      "inputs": [
+        {
+          "key": "HPELEC2",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/elec2_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/elec2_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "HPELEC1",
+      "name": "FF777 v0.6",
+      "selected": true,
+      "label": "ELEC 1 - C2 ELEC / C2 AIR / R ELEC",
+      "inputs": [
+        {
+          "key": "HPELEC1",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/elec1_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/elec1_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "BLEEDLPACK",
+      "name": "FF777 v0.6",
+      "selected": true,
+      "label": "L PACK OFF / AUTO",
+      "inputs": [
+        {
+          "key": "BLEEDLPACK",
+          "applyOnConnect": false,
+          "events": {
+            "0": "CMD FlyWithLua/B107_FF777/left_pack_auto",
+            "1": "CMD FlyWithLua/B107_FF777/left_pack_auto",
+            "2": "CMD FlyWithLua/B107_FF777/left_pack_off",
+            "UP": "CMD FlyWithLua/B107_FF777/left_pack_off",
+            "MID": "CMD FlyWithLua/B107_FF777/left_pack_auto",
+            "DOWN": "CMD FlyWithLua/B107_FF777/left_pack_auto"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "BLEEDRPACK",
+      "name": "FF777 v0.6",
+      "selected": true,
+      "label": "R PACK OFF / AUTO",
+      "inputs": [
+        {
+          "key": "BLEEDRPACK",
+          "applyOnConnect": false,
+          "events": {
+            "0": "CMD FlyWithLua/B107_FF777/right_pack_auto",
+            "1": "CMD FlyWithLua/B107_FF777/right_pack_auto",
+            "2": "CMD FlyWithLua/B107_FF777/right_pack_off",
+            "UP": "CMD FlyWithLua/B107_FF777/right_pack_off",
+            "MID": "CMD FlyWithLua/B107_FF777/right_pack_auto",
+            "DOWN": "CMD FlyWithLua/B107_FF777/right_pack_auto"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "BLRFAN",
+      "name": "FF777 v0.7",
+      "selected": true,
+      "label": "LEFT RECIRC -> UPPER",
+      "inputs": [
+        {
+          "key": "BLRFAN",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/recirc_upper_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/recirc_upper_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "BRRFAN",
+      "name": "FF777 v0.7",
+      "selected": true,
+      "label": "RIGHT RECIRC -> LOWER",
+      "inputs": [
+        {
+          "key": "BRRFAN",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/recirc_lower_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/recirc_lower_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "TRIMAIR",
+      "name": "FF777 v0.7",
+      "selected": true,
+      "label": "LEFT + RIGHT TRIM AIR",
+      "inputs": [
+        {
+          "key": "TRIMAIR",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/trim_air_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/trim_air_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "ACCAB",
+      "name": "FF777 v0.7",
+      "selected": true,
+      "label": "CABIN UTILITY",
+      "inputs": [
+        {
+          "key": "ACCAB",
+          "applyOnConnect": false,
+          "events": {
+            "UP": "CMD FlyWithLua/B107_FF777/cabin_util_off",
+            "DOWN": "CMD FlyWithLua/B107_FF777/cabin_util_on"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "EMEREXITLT",
+      "name": "FF777 v0.7",
+      "selected": true,
+      "label": "EMER LIGHTS OFF / ARMED / ON",
+      "inputs": [
+        {
+          "key": "EMEREXITLT",
+          "applyOnConnect": false,
+          "events": {
+            "0": "CMD 1-sim/command/emerLightSwitch_set_2",
+            "1": "CMD 1-sim/command/emerLightSwitch_set_1",
+            "2": "CMD 1-sim/command/emerLightSwitch_set_0",
+            "DOWN": "CMD 1-sim/command/emerLightSwitch_set_0",
+            "MID": "CMD 1-sim/command/emerLightSwitch_set_1",
+            "UP": "CMD 1-sim/command/emerLightSwitch_set_2"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "DOMEWHITEDIM",
+      "name": "FF777 v0.7",
+      "selected": true,
+      "label": "DOME BRIGHT + / STORM / DIM -",
+      "inputs": [
+        {
+          "key": "DOMEWHITEDIM",
+          "applyOnConnect": false,
+          "events": {
+            "0": "CMD FlyWithLua/B107_FF777/dome_bright",
+            "1": "CMD FlyWithLua/B107_FF777/dome_storm",
+            "2": "CMD FlyWithLua/B107_FF777/dome_dim",
+            "UP": "CMD FlyWithLua/B107_FF777/dome_bright",
+            "MID": "CMD FlyWithLua/B107_FF777/dome_storm",
+            "DOWN": "CMD FlyWithLua/B107_FF777/dome_dim"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "PANEL_BRIGHT",
+      "name": "FF777 v0.7",
+      "selected": true,
+      "label": "PANEL BRIGHT -> MASTER BRIGHT",
+      "inputs": [
+        {
+          "key": "ENCBRIGHT1",
+          "applyOnConnect": false,
+          "events": {
+            "0": "CMD FlyWithLua/B107_FF777/master_bright_0",
+            "1": "CMD FlyWithLua/B107_FF777/master_bright_0",
+            "2": "CMD FlyWithLua/B107_FF777/master_bright_0",
+            "3": "CMD FlyWithLua/B107_FF777/master_bright_0",
+            "4": "CMD FlyWithLua/B107_FF777/master_bright_0",
+            "5": "CMD FlyWithLua/B107_FF777/master_bright_0",
+            "6": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "7": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "8": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "9": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "10": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "11": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "12": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "13": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "14": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "15": "CMD FlyWithLua/B107_FF777/master_bright_1",
+            "16": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "17": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "18": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "19": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "20": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "21": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "22": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "23": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "24": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "25": "CMD FlyWithLua/B107_FF777/master_bright_2",
+            "26": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "27": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "28": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "29": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "30": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "31": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "32": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "33": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "34": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "35": "CMD FlyWithLua/B107_FF777/master_bright_3",
+            "36": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "37": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "38": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "39": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "40": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "41": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "42": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "43": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "44": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "45": "CMD FlyWithLua/B107_FF777/master_bright_4",
+            "46": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "47": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "48": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "49": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "50": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "51": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "52": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "53": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "54": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "55": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "56": "CMD FlyWithLua/B107_FF777/master_bright_5",
+            "57": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "58": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "59": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "60": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "61": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "62": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "63": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "64": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "65": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "66": "CMD FlyWithLua/B107_FF777/master_bright_6",
+            "67": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "68": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "69": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "70": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "71": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "72": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "73": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "74": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "75": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "76": "CMD FlyWithLua/B107_FF777/master_bright_7",
+            "77": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "78": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "79": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "80": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "81": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "82": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "83": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "84": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "85": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "86": "CMD FlyWithLua/B107_FF777/master_bright_8",
+            "87": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "88": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "89": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "90": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "91": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "92": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "93": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "94": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "95": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "96": "CMD FlyWithLua/B107_FF777/master_bright_9",
+            "97": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "98": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "99": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "100": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "101": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "102": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "103": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "104": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "105": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "106": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "107": "CMD FlyWithLua/B107_FF777/master_bright_10",
+            "108": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "109": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "110": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "111": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "112": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "113": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "114": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "115": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "116": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "117": "CMD FlyWithLua/B107_FF777/master_bright_11",
+            "118": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "119": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "120": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "121": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "122": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "123": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "124": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "125": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "126": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "127": "CMD FlyWithLua/B107_FF777/master_bright_12",
+            "128": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "129": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "130": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "131": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "132": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "133": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "134": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "135": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "136": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "137": "CMD FlyWithLua/B107_FF777/master_bright_13",
+            "138": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "139": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "140": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "141": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "142": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "143": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "144": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "145": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "146": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "147": "CMD FlyWithLua/B107_FF777/master_bright_14",
+            "148": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "149": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "150": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "151": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "152": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "153": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "154": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "155": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "156": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "157": "CMD FlyWithLua/B107_FF777/master_bright_15",
+            "158": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "159": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "160": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "161": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "162": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "163": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "164": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "165": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "166": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "167": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "168": "CMD FlyWithLua/B107_FF777/master_bright_16",
+            "169": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "170": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "171": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "172": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "173": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "174": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "175": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "176": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "177": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "178": "CMD FlyWithLua/B107_FF777/master_bright_17",
+            "179": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "180": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "181": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "182": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "183": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "184": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "185": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "186": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "187": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "188": "CMD FlyWithLua/B107_FF777/master_bright_18",
+            "189": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "190": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "191": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "192": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "193": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "194": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "195": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "196": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "197": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "198": "CMD FlyWithLua/B107_FF777/master_bright_19",
+            "199": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "200": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "201": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "202": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "203": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "204": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "205": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "206": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "207": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "208": "CMD FlyWithLua/B107_FF777/master_bright_20",
+            "209": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "210": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "211": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "212": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "213": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "214": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "215": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "216": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "217": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "218": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "219": "CMD FlyWithLua/B107_FF777/master_bright_21",
+            "220": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "221": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "222": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "223": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "224": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "225": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "226": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "227": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "228": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "229": "CMD FlyWithLua/B107_FF777/master_bright_22",
+            "230": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "231": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "232": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "233": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "234": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "235": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "236": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "237": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "238": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "239": "CMD FlyWithLua/B107_FF777/master_bright_23",
+            "240": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "241": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "242": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "243": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "244": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "245": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "246": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "247": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "248": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "249": "CMD FlyWithLua/B107_FF777/master_bright_24",
+            "250": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "251": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "252": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "253": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "254": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "255": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "256": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "257": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "258": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "259": "CMD FlyWithLua/B107_FF777/master_bright_25",
+            "260": "CMD FlyWithLua/B107_FF777/master_bright_26",
+            "261": "CMD FlyWithLua/B107_FF777/master_bright_26",
+            "262": "CMD FlyWithLua/B107_FF777/master_bright_26",
+            "263": "CMD FlyWithLua/B107_FF777/master_bright_26",
+            "264": "CMD FlyWithLua/B107_FF777/master_bright_26",
+            "265": "CMD FlyWithLua/B107_FF777/master_bright_26"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "GRDCALL",
+      "name": "FF777 v0.7.3",
+      "selected": true,
+      "label": "GRD CALL -> MASTER BRIGHT PUSH",
+      "inputs": [
+        {
+          "key": "GRDCALL",
+          "applyOnConnect": false,
+          "events": {
+            "PRESS": "CMD 1-sim/command/masterBrightLightRotary_push"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "ENCFLTALT",
+      "name": "FF777 v0.7.5",
+      "selected": true,
+      "label": "FLT ALT -> OVHD + CB",
+      "inputs": [
+        {
+          "key": "ENCFLTALT",
+          "applyOnConnect": false,
+          "events": {
+            "LEFT": "CMD 1-sim/command/ovhdLightRotary_rotary-\nCMD 1-sim/command/cbLightRotary_rotary-",
+            "RIGHT": "CMD 1-sim/command/ovhdLightRotary_rotary+\nCMD 1-sim/command/cbLightRotary_rotary+"
+          }
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "control": "ENCLANDALT",
+      "name": "FF777 v0.7.5",
+      "selected": true,
+      "label": "LAND ALT -> GLARESHIELD PNL",
+      "inputs": [
+        {
+          "key": "ENCLANDALT",
+          "applyOnConnect": false,
+          "events": {
+            "LEFT": "CMD 1-sim/command/glareshieldPanelRotary_rotary-",
+            "RIGHT": "CMD 1-sim/command/glareshieldPanelRotary_rotary+"
+          }
+        }
+      ],
+      "outputs": []
+    }
+  ]
+}
